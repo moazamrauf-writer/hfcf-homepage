@@ -33,8 +33,8 @@ button:hover{transform:translateY(-1px)}
 @keyframes hfcf-rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 .hfcf-trust{grid-auto-rows:auto}
 @media (prefers-reduced-motion:no-preference){
-a[aria-label="Give now"]{animation:hfcf-pulse 3.2s ease-out infinite}
-a[aria-label="Give now"] svg{animation:hfcf-beat 1.6s ease-in-out infinite}
+a[aria-label="Donate now"]{animation:hfcf-pulse 3.2s ease-out infinite}
+a[aria-label="Donate now"] svg{animation:hfcf-beat 1.6s ease-in-out infinite}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 html{scroll-behavior:smooth}
@@ -54,8 +54,8 @@ section>div[style*="max-width"]>*:not(.hfcf-g3):not(.hfcf-g4){animation:hfcf-ris
 [style*="background:#00FFC8"],[style*="background:#00FFC8"] :not([style*="background"]):not([style*="color:#fff"]):not([style*="color:#00FFC8"]),[style*="background: rgb(0, 255, 200)"],[style*="background: rgb(0, 255, 200)"] :not([style*="background"]){color:#020D19!important;-webkit-text-fill-color:#020D19!important}
 [style*="background:#00FFC8"] svg *,[style*="background: rgb(0, 255, 200)"] svg *{-webkit-text-fill-color:initial}
 [style*="color:#00B894"]{color:#00775F!important}
-a[aria-label="Give now"],a[aria-label="Give now"] *{color:#020D19!important;-webkit-text-fill-color:#020D19!important}
-header>nav a:last-child{-webkit-text-fill-color:#020D19!important}
+a[aria-label="Donate now"],a[aria-label="Donate now"] *{color:#020D19!important;-webkit-text-fill-color:#020D19!important}
+header>nav a:last-child{-webkit-text-fill-color:#020D19!important;background:#00FFC8!important}
 #g-presets button[aria-pressed="true"],#g-presets button[aria-pressed="true"] *,#cal-presets button[aria-pressed="true"]{-webkit-text-fill-color:#ffffff!important}
 
 .hfcf-burger{display:none}
@@ -125,8 +125,8 @@ table th,table td{padding-left:6px!important;padding-right:6px!important}
 #hfcf-track blockquote{padding-left:16px!important}
 #hfcf-track blockquote span:first-child{font-size:17px!important;line-height:1.45!important}
 /* floating give button */
-a[aria-label="Give now"]{color:#020D19!important;background:#00FFC8!important;font-weight:800!important;right:14px!important;bottom:14px!important;padding:11px 18px!important;font-size:15px!important;transition:opacity .25s ease,transform .25s ease!important}
-.hfcf-fab-hide a[aria-label="Give now"]{opacity:0!important;pointer-events:none!important;transform:translateY(12px)!important}
+a[aria-label="Donate now"]{color:#020D19!important;background:#00FFC8!important;font-weight:800!important;right:14px!important;bottom:14px!important;padding:11px 18px!important;font-size:15px!important;transition:opacity .25s ease,transform .25s ease!important}
+.hfcf-fab-hide a[aria-label="Donate now"]{opacity:0!important;pointer-events:none!important;transform:translateY(12px)!important}
 /* footer */
 footer{padding-left:20px!important;padding-right:20px!important}
 }
@@ -170,7 +170,7 @@ HFC Foundation
 <a href="news.html">News</a>
 <a href="blog.html" style="color:#00FFC8;border-bottom:2px solid #00FFC8;padding-bottom:2px">Blog</a>
 <a href="faq.html">FAQs</a>
-<a href="index.html#give" style="padding:11px 26px;border-radius:100px;border:2px solid #00FFC8;color:#ffffff;font-weight:600">Give Now</a>
+<a href="index.html#give" style="padding:11px 26px;border-radius:100px;border:2px solid #00FFC8;color:#ffffff;font-weight:600">Donate Now</a>
 </nav>
 <div style="color:#ffffff;font-size:14px;line-height:1.4"><span style="color:#00FFC8;font-weight:600">Need help?</span><br>+92 322 071 1929</div>
 </header>
@@ -218,7 +218,7 @@ HFC Foundation
 <h2 style="margin:0;font-size:clamp(30px,3.6vw,46px);line-height:1.15;color:#ffffff">Care Like This <span style="color:#00FFC8">Needs Hands.</span></h2>
 <p style="margin:0;font-size:18px;max-width:620px">Your gift helps us give every girl the steady, thoughtful care these posts describe.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:6px">
-<a href="index.html#give" style="background:#00FFC8;color:#020D19;font-weight:600;padding:16px 34px;border-radius:10px">Give Now</a>
+<a href="index.html#give" style="background:#00FFC8;color:#020D19;font-weight:600;padding:16px 34px;border-radius:10px">Donate Now</a>
 <a href="faq.html#volunteer" style="border:2px solid #ffffff;color:#ffffff;font-weight:600;padding:14px 32px;border-radius:10px">Volunteer with Us</a>
 </div>
 </div>
@@ -285,7 +285,7 @@ HFC Foundation
 
 <!-- STICKY GIVE BUTTON (stays on screen while scrolling) -->
 <div style="position:sticky;bottom:0;height:0;z-index:60;pointer-events:none">
-<a href="index.html#give" aria-label="Give now" style="pointer-events:auto;position:absolute;right:24px;bottom:24px;display:flex;align-items:center;gap:10px;background:#00FFC8;color:#020D19;font-family:Onest,sans-serif;font-weight:700;font-size:16px;padding:14px 26px;border-radius:100px;box-shadow:0 8px 24px rgba(2,13,25,0.28)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#020D19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>Give Now</a>
+<a href="index.html#give" aria-label="Donate now" style="pointer-events:auto;position:absolute;right:24px;bottom:24px;display:flex;align-items:center;gap:10px;background:#00FFC8;color:#020D19;font-family:Onest,sans-serif;font-weight:700;font-size:16px;padding:14px 26px;border-radius:100px;box-shadow:0 8px 24px rgba(2,13,25,0.28)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#020D19" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>Donate Now</a>
 </div>
 
 </div>
